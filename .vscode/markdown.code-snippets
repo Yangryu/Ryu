@@ -1,0 +1,16 @@
+{
+  "新文章头部": {
+    "prefix": "post",
+    "body": [
+      "---",
+      "title: ${1:标题写这里}",
+      "date: ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE}",
+      "column: ${2|生活随笔,学习记录,作品集,爱好,小站日志|}",
+      "tags: [${3}]",
+      "---",
+      "",
+      "$0"
+    ],
+    "description": "插入文章 frontmatter（打 post 再按 Tab）"
+  }
+}
