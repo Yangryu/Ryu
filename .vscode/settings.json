@@ -12,5 +12,11 @@
       "comments": false,
       "strings": true
     }
-  }
+  },
+
+  "MarkdownPaste.path": "C:/Users/Lenovo/Documents/deepseek-harness/default-workspace/my-blog/public/images",
+  "MarkdownPaste.basePath": "C:/Users/Lenovo/Documents/deepseek-harness/default-workspace/my-blog/public/images",
+  "MarkdownPaste.nameBase": "img-${datetime|yyyyMMdd-HHmmss}",
+  "MarkdownPaste.silence": true,
+  "MarkdownPaste.encodePath": "none"
 }
