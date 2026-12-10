@@ -14,3 +14,7 @@ Thumbs.db
 .preview/
 .preview-build.cjs
 
+
+.preview-post.cjs
+.setclip.ps1
+
